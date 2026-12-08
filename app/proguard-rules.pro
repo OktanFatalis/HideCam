@@ -1,0 +1,5 @@
+-repackageclasses ''
+-allowaccessmodification
+-overloadaggressively
+-optimizationpasses 5
+-dontwarn **
