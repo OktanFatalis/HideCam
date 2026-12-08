@@ -10,3 +10,8 @@ local.properties
 *.p12
 .idea/
 *.iml
+# demo video working files (raw phone recordings may contain private notifications)
+video/raw/
+video/out/
+video/layers/
+video/*.fcproj

@@ -1,6 +1,16 @@
 # HideCam
 
-Лёгкая камера для Android 13+ (**~33 КБ**) в стиле Google Pixel: фото и видео со звуком, запись при выключенном экране и управление кнопками громкости.
+![HideCam demo](docs/demo.gif)
+
+🎬 **[Full demo video — 34 s, MP4](docs/demo.mp4)**
+
+**EN** — A tiny (**~33 KB**) Pixel-style camera for Android 13+. Shoots photos and video with sound, keeps recording with the screen off, and starts / stops recording with a double press of the volume button (single press of Vol− takes a photo). Resolution (up to 4K), frame rate, codec (H.264 / H.265), bitrate and button actions are all configurable.
+
+**RU** — Крошечная (**~33 КБ**) камера в стиле Google Pixel для Android 13+. Фото и видео со звуком, запись продолжается при выключенном экране, запуск и остановка записи — двойным нажатием кнопки громкости (одно нажатие «Громкость −» — фото). Разрешение (до 4K), частота кадров, кодек (H.264 / H.265), битрейт и назначение кнопок настраиваются.
+
+⬇️ **[Download HideCam.apk](https://github.com/OktanFatalis/HideCam/releases/latest/download/HideCam.apk)**
+
+---
 
 ## Возможности
 
@@ -43,3 +53,7 @@ keytool -genkeypair -keystore sign.jks -alias h -keyalg EC -groupname secp256r1 
 ```
 
 `v2sign.py` — минимальная реализация APK Signature Scheme v2 без выравнивания блока подписи до 4 КБ (`apksigner` его добавляет); результат проходит `apksigner verify`.
+
+## Демо-видео
+
+Ролик снят с экрана Poco F6 (`adb screenrecord`) и смонтирован в FilmCraft: интерфейс разрезан на слои (`video/layers.py`) для параллакса и 3D-разборки, музыка сгенерирована скриптом `video/music.py` (оригинальная, без лицензионных ограничений).
